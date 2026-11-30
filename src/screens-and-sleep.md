@@ -29,12 +29,6 @@ fitTableau();
 addEventListener("resize", fitTableau);
 </script>
 
-  <section class="story-section" aria-labelledby="trend-heading">
-    <p class="section-label">Interpreting the pattern</p>
-    <h2 id="trend-heading">What does the pattern reveal?</h2>
-    <p>The clearest gap is between the lightest and the heaviest users. The middle groups are not perfectly smooth: students who use social media “about once a day” (32%) sleep enough slightly more often than those who use it “less than once a day” (30%). Individual students in the Kaggle sample point the same way: almost every student who uses social media six or more hours a day sleeps under the recommended seven hours.</p>
-    <p class="transition">If heavy social media use goes along with short sleep, does that short sleep actually matter? Our next research question looks at mental health and grades.</p>
-  </section>
 
   <section class="method-card" aria-labelledby="method-heading">
     <div class="method-heading">
