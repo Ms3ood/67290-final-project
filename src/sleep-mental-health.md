@@ -23,12 +23,6 @@ theme: [near-midnight, wide]
   <tableau-viz id="tableau-sleep-mental-health" src="https://public.tableau.com/views/saoude-final-project/Dashboard1" toolbar="bottom" hide-tabs width="100%" height="1050"></tableau-viz>
 </div>
 
-  <section class="story-section" aria-labelledby="trend-heading">
-    <p class="section-label">Interpreting the pattern</p>
-    <h2 id="trend-heading">What does the pattern reveal?</h2>
-    <p>Mental health scores rise step by step with sleep: 5.1 for students who sleep under six hours, 6.0 for six to seven, 7.1 for seven to eight and 7.6 for eight or more. Phone use ties it together: among students who use their phone five or more hours a day, 63% sleep under six hours, while almost none of those using it one to three hours a day do. Use the “Daily phone use” filter to watch the short-sleep group grow and shrink.</p>
-    <p class="transition">Together, our three questions tell one story: sleep loss is common, heavy phone use goes along with it, and short sleep goes with worse mental health and lower grades. The Final Report brings the findings together.</p>
-  </section>
 
   <section class="method-card" aria-labelledby="method-heading">
     <div class="method-heading">
