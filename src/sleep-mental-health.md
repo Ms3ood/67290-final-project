@@ -19,7 +19,7 @@ theme: [near-midnight, wide]
 
 <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 
-<div class="grid grid-cols-1">
+<div class="grid grid-cols-1" style="height:1052px;">
   <tableau-viz id="tableau-sleep-mental-health" src="https://public.tableau.com/views/saoude-final-project/Dashboard1" toolbar="bottom" hide-tabs width="100%" height="1050"></tableau-viz>
 </div>
 
