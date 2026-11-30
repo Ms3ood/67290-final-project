@@ -29,12 +29,6 @@ fitTableau();
 addEventListener("resize", fitTableau);
 </script>
 
-  <section class="story-section" aria-labelledby="trend-heading">
-    <p class="section-label">Interpreting the pattern</p>
-    <h2 id="trend-heading">What does the trend reveal?</h2>
-    <p>The trend shows a pronounced decline in adequate sleep between 2015 and 2019, followed by a gradual but incomplete recovery. The later improvement is encouraging, but the 2025 estimate still does not return to the 2015 level. Across the decade, getting at least eight hours of sleep remained the exception rather than the norm for surveyed students.</p>
-    <p class="transition">That incomplete recovery leads to our next research question: how might screen time and social media use be connected to how much sleep teenagers get?</p>
-  </section>
 
   <section class="method-card" aria-labelledby="method-heading">
     <div class="method-heading">
